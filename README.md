@@ -1,5 +1,7 @@
 # K_21 cannot be decomposed into 7 icosahedra
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25880923.svg)](https://doi.org/10.5281/zenodo.25880923)
+
 The complete graph on 21 points has 210 edges, and the graph of the icosahedron has 30. This
 repository proves that the 210 edges cannot be divided into 7 icosahedra. In the language of design
 theory: there is no icosahedron design of order 21.
