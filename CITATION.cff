@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "No icosahedron design of order 21: a computer-assisted proof"
+abstract: >-
+  This repository proves that the 210 edges of the complete graph on 21 points cannot be divided
+  into 7 icosahedra: a Lean 4 proof reduces the statement to 8,590 explicit formulas in propositional
+  logic. A SAT computation shows that none of them is satisfiable: for each formula the solver
+  CaDiCaL produced a proof, and the formally verified checker cake_lsr accepted it, outside Lean.
+authors:
+  - family-names: Kutubidze
+    given-names: Giorgi
+license: MIT
+repository-code: "https://github.com/GKutubidze/icosahedron-design-order-21"
+version: "1.0"
