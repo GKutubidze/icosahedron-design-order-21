@@ -6,6 +6,7 @@ theory: there is no icosahedron design of order 21.
 
 Forbes and Griggs [1] determined for which v the complete graph K_v can be divided into icosahedra,
 with six values of v left open. The smallest of them is 21.
+This repository settles only v = 21; the cases 141, 156, 201, 261 and 276 are not addressed.
 
 The proof has two parts:
 
@@ -13,6 +14,10 @@ The proof has two parts:
    none of them is satisfiable, there is no decomposition.
 2. **A SAT computation** shows that none of them is satisfiable. For each formula the solver CaDiCaL
    produced a proof, and the formally verified checker `cake_lsr` accepted it.
+
+The proofs of unsatisfiability (about 1.13 TB) were checked as they were produced and not stored;
+only their SHA-256 hashes are recorded. Any case can be rerun. That the checked files are exactly the
+formulas in the Lean theorem is shown by comparing hashes, outside Lean.
 
 ## The theorem
 
@@ -115,6 +120,12 @@ unchanged. These are the differences:
 
 `sha256sum -c lean/logs/audited_files.sha256` compares the files in `step1/` and `step3/` with the
 sums that were recorded before the work on the Lean proof began.
+
+## Authorship and use of AI
+
+Author: Giorgi Kutubidze. The search for the result, the verification code and the Lean formalisation
+were produced largely by Anthropic's Claude (including Claude Code), directed by the author. No
+mathematician has reviewed the work yet.
 
 ## Reference
 
