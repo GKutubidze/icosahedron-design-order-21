@@ -1,0 +1,41 @@
+⚠ [6682/6728] Built K21.Statement (548ms)
+⚠ [6683/6728] Ran K21.Statement:irArts
+✔ [6684/6728] Built K21.Data (2.3s)
+✔ [6686/6728] Built K21.Witness (2.3s)
+✔ [6688/6728] Built K21.Encoder (323ms)
+✔ [6690/6728] Built Dimacs (170ms)
+✔ [6692/6728] Built K21.Table (267ms)
+✔ [6694/6728] Built Dimacs:c.o (111ms)
+✔ [6695/6728] Built K21.Data:c.o (530ms)
+✔ [6696/6728] Built K21.Encoder:c.o (773ms)
+✔ [6697/6728] Built dimacs:exe (231ms)
+⚠ [6698/6728] Built K21.Ico (8.1s)
+⚠ [6699/6728] Ran K21.Ico:irArts
+⚠ [6700/6728] Built K21.Decomp (1.1s)
+⚠ [6701/6728] Ran K21.Decomp:irArts
+⚠ [6702/6728] Built K21.ClassNumber (941ms)
+⚠ [6703/6728] Ran K21.ClassNumber:irArts
+⚠ [6704/6728] Built K21.NormalForm (1.9s)
+⚠ [6705/6728] Ran K21.NormalForm:irArts
+⚠ [6706/6728] Built K21.Symmetry (1.1s)
+⚠ [6707/6728] Ran K21.Symmetry:irArts
+⚠ [6708/6728] Built K21.Group (1.6s)
+⚠ [6709/6728] Ran K21.Group:irArts
+✔ [6710/6728] Built K21.TableB1 (19s)
+⚠ [6712/6728] Built K21.K16 (15s)
+⚠ [6713/6728] Ran K21.K16:irArts
+✔ [6714/6728] Built K21.TableB0 (27s)
+⚠ [6716/6728] Built K21.Reduction (5.5s)
+⚠ [6717/6728] Ran K21.Reduction:irArts
+⚠ [6718/6728] Built K21.Truth (3.8s)
+⚠ [6719/6728] Ran K21.Truth:irArts
+⚠ [6720/6728] Built K21.Sound (3.4s)
+⚠ [6721/6728] Ran K21.Sound:irArts
+⚠ [6722/6728] Built K21.Main (881ms)
+⚠ [6723/6728] Ran K21.Main:irArts
+⚠ [6724/6728] Built K21.WellFormed (7.9s)
+⚠ [6725/6728] Ran K21.WellFormed:irArts
+⚠ [6726/6728] Built K21 (859ms)
+⚠ [6727/6728] Ran K21:irArts
+Build completed successfully (6728 jobs).
+clean build: exit 0, 52.832023334 s wall, peak memory of all processes 4177 MiB (incl. file cache), anon 479232

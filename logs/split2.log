@@ -1,0 +1,24 @@
+cube  0: |Stab_H(B0)|= 10  assignments=  112  orbits=   47  orbit sizes sum to total: True
+cube  1: |Stab_H(B0)|= 20  assignments=  110  orbits=   24  orbit sizes sum to total: True
+cube  2: |Stab_H(B0)|=  2  assignments=  112  orbits=   77  orbit sizes sum to total: True
+cube  3: |Stab_H(B0)|=  2  assignments=  114  orbits=   79  orbit sizes sum to total: True
+cube  4: |Stab_H(B0)|=  4  assignments=  114  orbits=   41  orbit sizes sum to total: True
+cube  5: |Stab_H(B0)|= 20  assignments=   90  orbits=   20  orbit sizes sum to total: True
+cube  6: |Stab_H(B0)|=  2  assignments=   94  orbits=   63  orbit sizes sum to total: True
+cube  7: |Stab_H(B0)|=  2  assignments=   92  orbits=   61  orbit sizes sum to total: True
+cube  8: |Stab_H(B0)|=  2  assignments=   94  orbits=   63  orbit sizes sum to total: True
+cube  9: |Stab_H(B0)|=  2  assignments=   94  orbits=   63  orbit sizes sum to total: True
+cube 10: |Stab_H(B0)|=  2  assignments=   96  orbits=   48  orbit sizes sum to total: True
+cube 11: |Stab_H(B0)|=  2  assignments=   92  orbits=   46  orbit sizes sum to total: True
+cube 12: |Stab_H(B0)|=  1  assignments=   94  orbits=   94  orbit sizes sum to total: True
+cube 13: |Stab_H(B0)|=  2  assignments=   96  orbits=   48  orbit sizes sum to total: True
+cube 14: |Stab_H(B0)|=  2  assignments=   94  orbits=   50  orbit sizes sum to total: True
+cube 15: |Stab_H(B0)|=  2  assignments=   96  orbits=   51  orbit sizes sum to total: True
+cube 16: |Stab_H(B0)|=200  assignments=   70  orbits=    3  orbit sizes sum to total: True
+cube 17: |Stab_H(B0)|=  8  assignments=   74  orbits=   16  orbit sizes sum to total: True
+cube 18: |Stab_H(B0)|=  4  assignments=   78  orbits=   21  orbit sizes sum to total: True
+cube 19: |Stab_H(B0)|=  4  assignments=   74  orbits=   20  orbit sizes sum to total: True
+cube 20: |Stab_H(B0)|=  4  assignments=   76  orbits=   20  orbit sizes sum to total: True
+cube 21: |Stab_H(B0)|=  2  assignments=   76  orbits=   38  orbit sizes sum to total: True
+cube 22: |Stab_H(B0)|=  2  assignments=   78  orbits=   39  orbit sizes sum to total: True
+total subcases: 1032

@@ -1,0 +1,7 @@
+step2/relaxed_k5.cnf: 15745 variables, 369972 clauses
+s SATISFIABLE
+n=21: 1 distinct decompositions, every block passes both checkers
+antipode of 0 in B0: {19: 1}
+planted graph with 150 edges: s SATISFIABLE
+n=21: 1 distinct decompositions, every block passes both checkers
+antipode of 0 in B0: {19: 1}

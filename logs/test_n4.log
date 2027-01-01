@@ -1,0 +1,3 @@
+(A) 6 packings: violated clauses match the forbidden flags exactly; flags seen: {('01', 'allowed'): 109, ('01', 'forbidden'): 9, ('1', 'forbidden'): 63, ('1', 'allowed'): 55, ('12', 'forbidden'): 54, ('12', 'allowed'): 64}
+(B) allowed=[0, 1]: packing found by solver, profile {1: 11, 0: 9}
+(B) allowed=[1]: packing found by solver, profile {1: 18}

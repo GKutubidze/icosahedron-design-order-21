@@ -1,0 +1,24 @@
+cube  0: n=2 allowed=[0, 1, 2]  |Stab_H(B0)|= 10  assignments=  509  orbits=  114  orbit sizes sum to total: True
+cube  1: n=2 allowed=[0, 1, 2]  |Stab_H(B0)|= 20  assignments=  484  orbits=   56  orbit sizes sum to total: True
+cube  2: n=2 allowed=[0, 1, 2]  |Stab_H(B0)|=  2  assignments=  507  orbits=  288  orbit sizes sum to total: True
+cube  3: n=2 allowed=[0, 1, 2]  |Stab_H(B0)|=  2  assignments=  531  orbits=  306  orbit sizes sum to total: True
+cube  4: n=2 allowed=[0, 1, 2]  |Stab_H(B0)|=  4  assignments=  531  orbits=  161  orbit sizes sum to total: True
+cube  5: n=1 allowed=[1]  |Stab_H(B0)|= 20  assignments=  810  orbits=   94  orbit sizes sum to total: True
+cube  6: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  836  orbits=  479  orbit sizes sum to total: True
+cube  7: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  814  orbits=  474  orbit sizes sum to total: True
+cube  8: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  836  orbits=  492  orbit sizes sum to total: True
+cube  9: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  818  orbits=  478  orbit sizes sum to total: True
+cube 10: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  840  orbits=  420  orbit sizes sum to total: True
+cube 11: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  832  orbits=  416  orbit sizes sum to total: True
+cube 12: n=1 allowed=[1]  |Stab_H(B0)|=  1  assignments=  836  orbits=  836  orbit sizes sum to total: True
+cube 13: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  840  orbits=  420  orbit sizes sum to total: True
+cube 14: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  818  orbits=  412  orbit sizes sum to total: True
+cube 15: n=1 allowed=[1]  |Stab_H(B0)|=  2  assignments=  840  orbits=  423  orbit sizes sum to total: True
+cube 16: n=0 allowed=[0, 1]  |Stab_H(B0)|=200  assignments= 1390  orbits=   27  orbit sizes sum to total: True
+cube 17: n=0 allowed=[0, 1]  |Stab_H(B0)|=  8  assignments= 1390  orbits=  239  orbit sizes sum to total: True
+cube 18: n=0 allowed=[0, 1]  |Stab_H(B0)|=  4  assignments= 1390  orbits=  355  orbit sizes sum to total: True
+cube 19: n=0 allowed=[0, 1]  |Stab_H(B0)|=  4  assignments= 1390  orbits=  355  orbit sizes sum to total: True
+cube 20: n=0 allowed=[0, 1]  |Stab_H(B0)|=  4  assignments= 1390  orbits=  355  orbit sizes sum to total: True
+cube 21: n=0 allowed=[0, 1]  |Stab_H(B0)|=  2  assignments= 1390  orbits=  695  orbit sizes sum to total: True
+cube 22: n=0 allowed=[0, 1]  |Stab_H(B0)|=  2  assignments= 1390  orbits=  695  orbit sizes sum to total: True
+total subcases: 8590

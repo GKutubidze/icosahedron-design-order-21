@@ -1,0 +1,30 @@
+|G| = 60000, |orbit of 6| = 15, |H| = 4000
+admissible B0 edge sets: 35320
+  cube  0  q=[8, 11, 9, 12, 14]  orbit=  400  |Stab|= 10  product=4000
+  cube  1  q=[8, 11, 9, 12, 15]  orbit=  200  |Stab|= 20  product=4000
+  cube  2  q=[8, 11, 9, 12, 16]  orbit= 2000  |Stab|=  2  product=4000
+  cube  3  q=[8, 11, 9, 13, 16]  orbit= 2000  |Stab|=  2  product=4000
+  cube  4  q=[8, 11, 9, 16, 18]  orbit= 1000  |Stab|=  4  product=4000
+  cube  5  q=[8, 11, 13, 15, 12]  orbit=  200  |Stab|= 20  product=4000
+  cube  6  q=[8, 11, 13, 15, 16]  orbit= 2000  |Stab|=  2  product=4000
+  cube  7  q=[8, 11, 13, 16, 12]  orbit= 2000  |Stab|=  2  product=4000
+  cube  8  q=[8, 11, 13, 16, 14]  orbit= 2000  |Stab|=  2  product=4000
+  cube  9  q=[8, 11, 13, 16, 15]  orbit= 2000  |Stab|=  2  product=4000
+  cube 10  q=[8, 11, 13, 16, 18]  orbit= 2000  |Stab|=  2  product=4000
+  cube 11  q=[8, 11, 16, 12, 17]  orbit= 2000  |Stab|=  2  product=4000
+  cube 12  q=[8, 11, 16, 12, 18]  orbit= 4000  |Stab|=  1  product=4000
+  cube 13  q=[8, 11, 16, 13, 18]  orbit= 2000  |Stab|=  2  product=4000
+  cube 14  q=[8, 11, 16, 18, 12]  orbit= 2000  |Stab|=  2  product=4000
+  cube 15  q=[8, 11, 16, 18, 13]  orbit= 2000  |Stab|=  2  product=4000
+  cube 16  q=[11, 13, 15, 12, 14]  orbit=   20  |Stab|=200  product=4000
+  cube 17  q=[11, 13, 15, 12, 16]  orbit=  500  |Stab|=  8  product=4000
+  cube 18  q=[11, 13, 15, 16, 18]  orbit= 1000  |Stab|=  4  product=4000
+  cube 19  q=[11, 13, 16, 12, 17]  orbit= 1000  |Stab|=  4  product=4000
+  cube 20  q=[11, 13, 16, 12, 18]  orbit= 1000  |Stab|=  4  product=4000
+  cube 21  q=[11, 13, 16, 14, 17]  orbit= 2000  |Stab|=  2  product=4000
+  cube 22  q=[11, 13, 16, 14, 18]  orbit= 2000  |Stab|=  2  product=4000
+orbits: 23, orbit sizes sum to 35320 = admissible count: True
+
+real	0m1.901s
+user	0m1.831s
+sys	0m0.054s

@@ -1,0 +1,6 @@
+finished
+src/run_all.sh: line 4: 1793872 Killed                     python3 src/run_cases.py step3/split3 step3/results.jsonl --workers "${W:-12}" --limit 20000 "$@"
+exit 137
+n=2: 31/925 verified, other 0, cpu-s mean 605.2 median 619.97 max 1253.67, proof 32.43 GB, est. remaining 150.3 core-h
+n=0: 2721/2721 verified, other 0, cpu-s mean 16.4 median 14.62 max 115.96, proof 82.72 GB, est. remaining 0.0 core-h
+n=1: 4944/4944 verified, other 0, cpu-s mean 9.2 median 9.05 max 34.26, proof 74.83 GB, est. remaining 0.0 core-h

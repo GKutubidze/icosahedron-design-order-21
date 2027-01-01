@@ -1,0 +1,12 @@
+step3/bench/cube12.default.log:c UNKNOWN
+step3/bench/cube12.default.log:c conflicts: 3833220 4340.18 per second 
+step3/bench/cube12.default.log:c total process time since initialization: 883.26 seconds
+step3/bench/cube12.unsat.log:c UNKNOWN
+step3/bench/cube12.unsat.log:c conflicts: 4362347 4936.32 per second 
+step3/bench/cube12.unsat.log:c total process time since initialization: 883.79 seconds
+step3/bench/cube16.default.log:c UNKNOWN
+step3/bench/cube16.default.log:c conflicts: 3914847 4439.75 per second 
+step3/bench/cube16.default.log:c total process time since initialization: 881.83 seconds
+step3/bench/cube16.unsat.log:c UNKNOWN
+step3/bench/cube16.unsat.log:c conflicts: 4677316 5296.61 per second 
+step3/bench/cube16.unsat.log:c total process time since initialization: 883.14 seconds

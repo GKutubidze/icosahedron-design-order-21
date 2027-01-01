@@ -1,0 +1,6 @@
+{"cube": 3, "clauses": 436431, "false_in_every_structure": 0, "structures": 14, "bad edges": 510, "excused": 8475, "UNEXCUSED": 0, "solver SAT": 14, "control caught": 14}
+{"cube": 2, "clauses": 436431, "false_in_every_structure": 0, "structures": 14, "bad edges": 495, "excused": 8077, "UNEXCUSED": 0, "solver SAT": 14, "control caught": 14}
+{"cube": 4, "clauses": 436431, "false_in_every_structure": 0, "structures": 14, "bad edges": 527, "excused": 8596, "UNEXCUSED": 0, "solver SAT": 14, "control caught": 14}
+{"cube": 5, "clauses": 1257321, "false_in_every_structure": 0, "structures": 14, "bad edges": 509, "excused": 13122, "UNEXCUSED": 0, "solver SAT": 14, "control caught": 14}
+{"cube": 6, "clauses": 1257321, "false_in_every_structure": 0, "structures": 14, "bad edges": 527, "excused": 13350, "UNEXCUSED": 0, "solver SAT": 14, "control caught": 14}
+{"cube": 13, "clauses": 1257321, "false_in_every_structure": 0, "structures": 14, "bad edges": 536, "excused": 13894, "UNEXCUSED": 0, "solver SAT": 14, "control caught": 14}

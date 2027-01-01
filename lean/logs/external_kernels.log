@@ -1,0 +1,6 @@
+nanoda: Checked 11434 declarations with no typechecker errors
+con-leche: accepted 10573 declarations (--verified)
+
+real	0m41.385s
+user	2m34.992s
+sys	0m5.921s

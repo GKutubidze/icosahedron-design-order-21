@@ -1,0 +1,18 @@
+k21_no_icosahedron_decomposition : (∀ (c : Fin 23), ∀ q ∈ subcases c, Unsat (formula c q)) → ¬∃ G, Decomposes G
+'K21.k21_no_icosahedron_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K21.k16_decomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K21.card_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K21.tableB0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K21.tableB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+rings_count : (List.map (fun a => (rings a).length) ringPts).sum = 35320
+apexes_count : (List.map (fun c => (apexes (badMask (rep c))).length) (List.finRange 23)).sum = 21412
+subcases_count : (List.map (fun c => (subcases c).length) (List.finRange 23)).sum = 8590
+'K21.rings_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K21.apexes_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K21.subcases_count' depends on axioms: [propext, Classical.choice]
+'K21.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K21.sat_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+formula_wf : ∀ (c : Fin 23) {q : ℕ × ℕ × ℕ}, q ∈ subcases c → ∀ C ∈ formula c q, ∀ l ∈ C, l ≠ 0 ∧ l.natAbs ≤ nvars c
+'K21.formula_wf' depends on axioms: [propext, Classical.choice, Quot.sound]
+card_H : Nat.card ↥H = 4000
+k16_decomposes : ∃ G, Decomposes G

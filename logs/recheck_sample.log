@@ -1,0 +1,4 @@
+cube 6 case 390: cnf-hash ok, proof reproduced byte for byte, lrat-check: c VERIFIED, kissat exit 20, drat-trim: s VERIFIED
+cube 21 case 443: cnf-hash ok, proof reproduced byte for byte, lrat-check: c VERIFIED, kissat exit 20, drat-trim: s VERIFIED
+cube 12 case 812: cnf-hash ok, proof reproduced byte for byte, lrat-check: c VERIFIED, kissat exit 20, drat-trim: s VERIFIED
+cube 22 case 411: cnf-hash ok, proof reproduced byte for byte, lrat-check: c VERIFIED, kissat exit 20, drat-trim: s VERIFIED

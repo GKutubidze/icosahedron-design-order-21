@@ -1,0 +1,23 @@
+00:16:54
+✔ [58/68] Built Cache.Upload (198ms)
+✔ [60/68] Built Cache.Upload:c.o (111ms)
+✔ [61/68] Built Cache.Lake (934ms)
+✔ [63/68] Built Cache.Main (786ms)
+✔ [65/68] Built Cache.Requests:c.o (3.3s)
+✔ [66/68] Built Cache.Lake:c.o (1.7s)
+✔ [67/68] Built Cache.Main:c.o (1.2s)
+✔ [68/68] Built cache:exe (1.4s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 9211 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+
+Still decompressing downloaded files...
+Decompressed 9211 file(s)
+Already decompressed 9211 file(s)
+00:19:04
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 3350 file(s)
+00:19:11
+8.2G	.lake

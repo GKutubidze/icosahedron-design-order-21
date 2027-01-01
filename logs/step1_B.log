@@ -1,0 +1,8 @@
+coordinates: 12 vertices, 30 edges, rings 5/5
+admissible B0 edge sets: 35320
+|H| = 4000
+Burnside: 92000 fixed pairs / 4000 = 23 orbits (remainder 0), closed on sample: yes
+
+real	0m1.823s
+user	0m1.797s
+sys	0m0.006s

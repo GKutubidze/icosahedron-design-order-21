@@ -1,0 +1,13 @@
+2027-01-02 01:14:14
+2173897ef0ecd86f02d740641cb3ea79eb14eccc4e44d91d67f56529c189b1ef  K21/Encoder.lean
+2892b26edb78c6e4404a1714538acba245ddb00c28b1b5174092b2acbc688f0e  K21/Data.lean
+68b6aab25162b5f96df64671adb037bd399af3ebb4e2f1758064106acf263ea0  Dimacs.lean
+72675ab206ff4a3e8f80a4eb2c8e06e83b065f95622ebd96d05cb38c205d1482  check_hashes.py
+07f43dc24ce76ed69812a3f44b8e5cea9745c91fd1a73cc6e11e2de43f8cc5eb  .lake/build/bin/dimacs
+base files: 23/23 identical, 449,046,536 bytes
+subcases: 8590/8590 hashes equal, 8590 written by Lean, 180,888,323,725 bytes hashed
+PASS
+
+real	4m14.962s
+user	43m8.270s
+sys	3m36.990s
