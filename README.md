@@ -16,7 +16,7 @@ The proof has two parts:
    produced a proof, and the formally verified checker `cake_lsr` accepted it.
 
 The proofs of unsatisfiability (about 1.13 TB) were checked as they were produced and not stored;
-only their SHA-256 hashes are recorded. Any case can be rerun. That the checked files are exactly the
+only their sizes, solving times and SHA-256 hashes are recorded. Any case can be rerun. That the checked files are exactly the
 formulas in the Lean theorem is shown by comparing hashes, outside Lean.
 
 ## The theorem
